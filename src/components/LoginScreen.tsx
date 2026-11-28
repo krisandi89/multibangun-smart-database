@@ -35,9 +35,11 @@ export function LoginScreen({ onLogin }: LoginScreenProps) {
       <div className="bg-white dark:bg-slate-900 rounded-3xl shadow-2xl w-full max-w-md p-6 sm:p-8 border border-slate-200 dark:border-slate-800 my-auto">
         {/* Branding */}
         <div className="text-center mb-6">
-          <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-600 to-red-700 mx-auto flex items-center justify-center text-white font-black text-xl shadow-lg shadow-red-500/20 mb-3">
-            MB
-          </div>
+          <img
+            src="/logo-multibangun.png"
+            alt="Logo PT. Multibangun Rekatama Patria"
+            className="w-16 h-16 rounded-2xl mx-auto shadow-lg shadow-red-900/25 mb-3 object-cover border border-red-900/20"
+          />
           <h2 className="text-2xl font-black tracking-tight" style={{ color: 'var(--text-primary)' }}>
             Multibangun <span className="gradient-text">Smart DB</span>
           </h2>

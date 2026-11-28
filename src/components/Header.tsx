@@ -45,9 +45,11 @@ export function Header({
           onClick={onResetFilters}
           className="flex items-center gap-2.5 text-left"
         >
-          <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-red-600 to-red-700 flex items-center justify-center text-white font-extrabold text-xs shadow-md">
-            MB
-          </div>
+          <img
+            src="/logo-multibangun.png"
+            alt="Logo PT. Multibangun Rekatama Patria"
+            className="w-8 h-8 rounded-xl shadow-md object-cover border border-red-900/20"
+          />
           <span className="font-extrabold text-base tracking-tight hidden sm:inline-block" style={{ color: 'var(--text-primary)' }}>
             Multibangun <span className="gradient-text">Smart DB</span>
           </span>

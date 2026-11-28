@@ -1,5 +1,13 @@
-const CACHE_NAME = 'multibangun-smart-db-v3';
-const SHELL_ASSETS = ['/', '/index.html', '/favicon.svg', '/manifest.webmanifest'];
+const CACHE_NAME = 'multibangun-smart-db-v4';
+const SHELL_ASSETS = [
+  '/',
+  '/index.html',
+  '/favicon.ico',
+  '/favicon.svg',
+  '/logo-multibangun.png',
+  '/icon-192.png',
+  '/manifest.webmanifest',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

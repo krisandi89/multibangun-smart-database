@@ -36,7 +36,7 @@ const EXAMPLE_PROMPTS = [
 
 function renderFormattedText(text: string) {
   return text.split('\n').map((line, lineIdx) => {
-    const parts = line.split(/(\*\*[^*]+\*\*)/g);
+    const parts = line.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
     return (
       <p key={lineIdx} className={line.trim() ? 'leading-relaxed' : 'h-2'}>
         {parts.map((part, pIdx) => {
@@ -45,6 +45,13 @@ function renderFormattedText(text: string) {
               <strong key={pIdx} className="font-bold text-slate-900 dark:text-white">
                 {part.slice(2, -2)}
               </strong>
+            );
+          }
+          if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
+            return (
+              <em key={pIdx} className="italic text-slate-800 dark:text-slate-100">
+                {part.slice(1, -1)}
+              </em>
             );
           }
           return <span key={pIdx}>{part}</span>;

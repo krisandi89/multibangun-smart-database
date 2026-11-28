@@ -340,9 +340,11 @@ export function App() {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="flex flex-col items-center gap-3">
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-600 to-red-700 flex items-center justify-center text-white font-black shadow-lg animate-pulse">
-            MB
-          </div>
+          <img
+            src="/logo-multibangun.png"
+            alt="Multibangun"
+            className="w-12 h-12 rounded-2xl shadow-lg animate-pulse object-cover"
+          />
           <p className="text-xs font-semibold text-slate-400">Memeriksa sesi autentikasi...</p>
         </div>
       </div>

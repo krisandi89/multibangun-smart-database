@@ -139,7 +139,15 @@
       ],
       "description": "Profil lengkap PT. Multibangun Rekatama Patria, spesialis geosintetik dan distributor resmi Tensar International.",
       "highlight": true,
-      "files": []
+      "files": [
+        {
+          "name": "Company Profile",
+          "path": "Assets/GDrive/Company Profile",
+          "type": "brosur",
+          "size": "-",
+          "gdriveId": "1oXhcVEww_rnZtmOF_hKEWJqmT3TIRGfO"
+        }
+      ]
     },
     {
       "id": 2,

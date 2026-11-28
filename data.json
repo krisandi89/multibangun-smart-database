@@ -522,6 +522,13 @@
           "type": "metode-pemasangan",
           "size": "1.6 MB",
           "gdriveId": ""
+        },
+        {
+          "name": "Brosur InterAx",
+          "path": "Assets/GDrive/Brosur InterAx",
+          "type": "brosur",
+          "size": "-",
+          "gdriveId": "1TWJBEKDfqfZu2T6aihQrHnHosMvI2Jku"
         }
       ]
     },

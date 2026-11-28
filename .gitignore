@@ -3,6 +3,12 @@ node_modules/
 .pnp
 .pnp.js
 
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.vercel
+
 # IDE
 .idea/
 .vscode/
@@ -21,6 +27,6 @@ npm-debug.log*
 dist/
 build/
 
-# Assets (hosted on Google Drive)
+# Assets (hosted on Google Drive / Cloud Storage)
 Assets/
 TEMPLATE_TAMBAH_PRODUK.md

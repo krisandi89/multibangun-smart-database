@@ -1,0 +1,19 @@
+{
+  "name": "Multibangun Smart Database",
+  "short_name": "Multibangun DB",
+  "description": "Katalog terindeks, pratinjau dokumen, dan asisten teknis produk geosintetik PT. Multibangun Rekatama Patria",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#dc2626",
+  "orientation": "portrait-primary",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
